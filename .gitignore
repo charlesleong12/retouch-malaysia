@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local session / design references
+.claude/
+referencerezo.png
+"logo square.jpg"
